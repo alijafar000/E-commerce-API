@@ -15,12 +15,12 @@ const options = {
         },
         servers: [
             {
-                url: 'http://localhost:8000',
-                description: 'Local Development Server'
-            },
-            {
                 url: 'https://e-commerce-api-qjeq.onrender.com',
                 description: 'Production Server'
+            },
+            {
+                url: 'http://localhost:8000',
+                description: 'Local Development Server'
             }
         ],
         tags: [
